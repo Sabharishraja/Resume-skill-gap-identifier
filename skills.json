@@ -1,0 +1,53 @@
+{
+  "programming": [
+    "python",
+    "java",
+    "c++",
+    "c#",
+    "javascript",
+    "c"
+  ],
+  "ml": [
+    "machine learning",
+    "deep learning",
+    "scikit-learn",
+    "tensorflow",
+    "pytorch",
+    "nlp", 
+    "computer vision",
+    "reinforcement learning"
+  ],
+  "database": [
+    "sql",
+    "mysql",
+    "postgresql",
+    "mongodb"
+  ],
+  "tools": [
+    "power bi",
+    "excel",
+    "tableau",
+    "git",
+    "docker",
+    "github"
+  ],
+  "cloud": [
+    "aws",
+    "azure",
+    "gcp"
+  ],
+  "web": [
+    "html",
+    "css",
+    "react",
+    "angular",
+    "vue"
+  ],
+  "framework": [
+    "django",
+    "flask",
+    "fastapi",
+    "laravel",
+    "spring"
+  ]
+}
